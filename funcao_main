@@ -1,0 +1,6 @@
+package org.kotlinlang.play 		// 1 - Definição de pacote (ideal para organização de código)
+
+fun main()							// 2 - Ponto de entrada de um código Kotlin, definido pela função [main]		
+{
+    println("Olá, Mundo!")			// 3 - Imprime na saída padrão um texto ou imagem, pulando linha
+}
